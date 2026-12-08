@@ -622,10 +622,12 @@ export default App;
 
 ## OUTPUT
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="1281" height="836" alt="image" src="https://github.com/user-attachments/assets/548398d8-47cc-4bdc-a48d-f39939798cb0" />
+<img width="1320" height="886" alt="image" src="https://github.com/user-attachments/assets/dbc78e80-39f6-4c37-be1d-2d25e1dce462" />
+<img width="1315" height="883" alt="image" src="https://github.com/user-attachments/assets/d49af417-0949-4150-a3d6-4867b58c4c94" />
+
+
+
 
 ## RESULT
 The program for creating BMI Calculator using React Router is executed successfully.
